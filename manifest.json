@@ -1,0 +1,27 @@
+{
+  "wersja": "0.9.3",
+  "opublikowano": "2026-11-30T21:57:01Z",
+  "pliki": [
+    {
+      "komponent": "agent",
+      "plik": "agent.msi",
+      "rozmiar_b": 10665984,
+      "sha256": "c55590404ebd019dc325a96acd64457a76b1d2503a69781fd2bfb05dddbd7bbe",
+      "podpis": "EPN0sGxhdSYTj9jZ+xkyLb5B/yPMvBqlAE2rOH/+VTHUBKrg5SQx4i7mDUfwMN501+CaJw8w7AgZg7LpBWgSDg=="
+    },
+    {
+      "komponent": "konsola",
+      "plik": "konsola.msi",
+      "rozmiar_b": 11190272,
+      "sha256": "a3bfe36ac24e80be1afa01292361c90146b475500492082b4ff7c62bbce16d14",
+      "podpis": "h8HE+9hi/oRuV9ggDj5xDFybjn4LmbnuejlQgNe0Q9azmGkVS68C9PcKZzhQTM4gaozVqluck+ph2ZzHOSEpBg=="
+    },
+    {
+      "komponent": "serwer",
+      "plik": "instalator-serwera.exe",
+      "rozmiar_b": 39313928,
+      "sha256": "ca389fe9cecea63b4c1044e3b5db5affde0f0974503539a722d60c81cd037932",
+      "podpis": "S+tSUZbz/qJ3esAaH/hD7R/o68A+2Cgh2tTfdJHvrmFNyi4Pvk9og6flgy+T5dlitJVJleG7zm4lga03iIe/Cw=="
+    }
+  ]
+}
