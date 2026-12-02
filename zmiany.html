@@ -15,6 +15,10 @@ code { font-family: Consolas, monospace; background: rgba(127, 127, 127, .15); p
 <body>
 <main>
 <h1>Zmiany w Statusniku</h1>
+<h2 id="0.9.6">0.9.6 (02.12.2026): komputery w domenie i poza nią</h2>
+<ul>
+<li><strong>W domenie czy poza domeną:</strong> w firmach z Active Directory lista komputerów ma przy nazwie odznakę „W domenie” (nazwa domeny w podpowiedzi) albo „Poza domeną”, a nagłówek karty komputera i linia opisu na telefonie pełny znacznik, np. „W domenie firma.local”. Komputer z agentem podaje to sam (agent 0.9.6, odczyt z Windows). Komputer bez agenta (zakładka Urządzenia sieciowe) dostaje „W domenie”, gdy skaner rozpozna go w sieci po nazwie konta komputera z AD; dopasowanie po samym adresie z DNS nie wystarcza, a komputer bez dopasowania zostaje bez znacznika. Znacznik widać tylko, gdy Active Directory jest skonfigurowane w Statusniku. Komputery ze starszym agentem nie mają znacznika do aktualizacji agenta. Komputer dołączony tylko do Microsoft Entra ID (bez lokalnej domeny) jest „Poza domeną”.</li>
+</ul>
 <h2 id="0.9.5">0.9.5 (01.12.2026): logowanie kontem Windows, serwery i UPS, poprawki z pilota</h2>
 <ul>
 <li><strong>Jeden przycisk „Zaloguj”:</strong> ekran logowania ma jeden formularz i jeden przycisk, także dla kont domenowych. Wpisz login domenowy (<code>FIRMA\jan</code>, <code>jan@firma.local</code> albo samo <code>jan</code>) i hasło Windows, a potem „Zaloguj” albo Enter: gdy w panelu nie ma konta lokalnego o tym loginie, serwer sprawdza hasło w Active Directory. Konto lokalne o tym samym loginie ma pierwszeństwo. Przycisk „Zaloguj kontem Windows (Active Directory)” zniknął. Nieudane próby tej samej osoby liczą się razem, więc 5 złych haseł blokuje konto na 15 minut jak dotąd.</li>
