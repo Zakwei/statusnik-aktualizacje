@@ -1,27 +1,27 @@
 {
-  "wersja": "0.9.9",
-  "opublikowano": "2026-12-09T20:03:51Z",
+  "wersja": "0.9.10",
+  "opublikowano": "2026-12-17T21:08:08Z",
   "pliki": [
     {
       "komponent": "agent",
       "plik": "agent.msi",
-      "rozmiar_b": 10686464,
-      "sha256": "a87859c64f4f66d7c3a8e0676597c50b8ee57fd4256d2e9217251433115c96a8",
-      "podpis": "LS/mCSOW1iPL86EgnjAlSKILKu9yd6h/zzbnwbYIgeczVnJH1BpVjzpWZrulXbdf3jOgzaxPz9Xtn3WBA2rLBQ=="
+      "rozmiar_b": 10682368,
+      "sha256": "8dcba6da3f446c19e113b07b19193c5927f67844f8cde3f2d3999c86058ef2a9",
+      "podpis": "DMPaJwDfI7meMPEDLxUL+j325Dvt6duTjaEmJrLSwM+swPzbX9mGjdqE2WSJ9V5gSD43bmekhNKu9ljya32pBQ=="
     },
     {
       "komponent": "konsola",
       "plik": "konsola.msi",
-      "rozmiar_b": 11198464,
-      "sha256": "9ab29761c92b24588a9295120f82521cabc6aa2bb80c1c36c551a44bd5be461e",
-      "podpis": "P/ZEcVrJcLxKRjNSvEf2/SjEtKe24n/fENo38atCjIBGg5d9VwpgHKKeRgbg3sv11gmWJ4KByXfhVsMufPpbCA=="
+      "rozmiar_b": 11202560,
+      "sha256": "f3ba1791c060a1afa1bdddfde9f9166d8ab9bfba33775bf1e3adb83f86db9472",
+      "podpis": "dBudTbRiUqMCYPFyWfOme86CCl4Yu7YngxIAC2VCyz48IAYqBazbMrhFk04YQvBRYMYTLvGe2+hBcDFLheotAQ=="
     },
     {
       "komponent": "serwer",
       "plik": "instalator-serwera.exe",
-      "rozmiar_b": 39767304,
-      "sha256": "8afef74da3de6fe273aa37bb20e6b496a4e2cab730af2eb36fe80fae7c5b4b9f",
-      "podpis": "TOeUjrD0h5Ld8lyzeaKt6pQubhb/MoeN3yVXD41oNkfvdHVssGj/tYuf1zT9J0RmM1G5vBK9dkMw6ol3oPqABw=="
+      "rozmiar_b": 40060192,
+      "sha256": "e96d2fbca499e2f30fe55c69ecba335445a9bec45ff29add77360d040e27e87c",
+      "podpis": "qrHYXxDEJNnFAUy9C6L6jw0Yh2noGASK810mh97jN6ltoG65lsS3P4lRdmAH2HJIHZko+MuVBzT8d6+Y8ZS3AQ=="
     }
   ]
 }
